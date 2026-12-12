@@ -1,7 +1,7 @@
 ---
 description: research management skill — rigorous multi-source research + 50+ verified research APIs (free & paid), MCP servers, datasets, feeds. Apply when researching any topic, evaluating sources, writing cited reports, or integrating research data into a project.
 globs:
-alwaysApply: true
+alwaysApply: false
 ---
 
 # research (Cursor rules export)

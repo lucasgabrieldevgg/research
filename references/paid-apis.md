@@ -126,7 +126,12 @@ r = httpx.post("https://api.exa.ai/search",
 Scrapes and structures Google (Web, News, Images, Scholar, Patents...) plus other engines, and returns clean JSON with the entire result anatomy (knowledge graph, related questions, pagination). It's the only practical way to get Google **Scholar** and **Patents** as data — legal-type and academic-type runs quietly depend on this.
 
 ```ts
-const r = await fetch(`https://serpapi.com/search.json?engine=google_scholar&q=spiking+neural+networks+energy&api_key=${process.env.SERPAPI_KEY}&num=10`);
+// Key from env only — never hardcode it or log the full URL (it carries the key).
+const params = new URLSearchParams({
+  engine: "google_scholar", q: "spiking neural networks energy",
+  api_key: process.env.SERPAPI_KEY ?? "", num: "10",
+});
+const r = await fetch(`https://serpapi.com/search.json?${params}`);
 const { organic_results } = await r.json(); // title, snippet, publication, cited_by
 ```
 

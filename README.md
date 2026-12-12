@@ -1,4 +1,10 @@
+<p align="center"><img src="assets/logo.svg" width="72" alt="research logo"></p>
+
 # research
+
+> Rigorous multi-source research, wired into real projects.
+
+**English** · [Português](README.pt-BR.md)
 
 A big skill for **research management** — running rigorous multi-source research and wiring research data into projects. Born from merging the best research-management skills found on GitHub/ClawHub with a live-verified catalog of free research APIs.
 

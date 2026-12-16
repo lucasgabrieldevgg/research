@@ -31,7 +31,7 @@ Plus a Cursor rules export at `exports/research.mdc`.
 
 **Claude Code / GLM / any SKILL.md host:**
 ```bash
-git clone https://github.com/lucasgabrieldevgg/research.git ~/.claude/skills/research
+git clone https://github.com/lucsdevgg/research.git ~/.claude/skills/research
 ```
 
 **Cursor:** copy `exports/research.mdc` to `.cursor/rules/research.mdc`.

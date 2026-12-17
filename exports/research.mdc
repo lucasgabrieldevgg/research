@@ -6,7 +6,7 @@ alwaysApply: false
 
 # research (Cursor rules export)
 
-The condensed form of the `research` skill — the full skill lives at github.com/lucasgabrieldevgg/research; this file carries the operating rules.
+The condensed form of the `research` skill — the full skill lives at github.com/lucsdevgg/research; this file carries the operating rules.
 
 ## The research contract
 
@@ -53,4 +53,4 @@ The condensed form of the `research` skill — the full skill lives at github.co
 If not, it's not done. Research ships at *verified and cited* — not at *plausible*.
 
 ---
-Sources & attribution: this export condenses the `research` skill (github.com/lucasgabrieldevgg/research), an original synthesis (MIT) merging samber/cc-skills deep-research (MIT), lingzhi227/agent-research-skills (unlicensed, credited), and mvanhorn/last30days-skill (MIT), with architectural reference from Imbad0202/academic-research-skills (CC, no text merged). All API, MCP, dataset, and pricing verification is original live-checked work for this repo. Full credits: ATTRIBUTION.md in the repo.
+Sources & attribution: this export condenses the `research` skill (github.com/lucsdevgg/research), an original synthesis (MIT) merging samber/cc-skills deep-research (MIT), lingzhi227/agent-research-skills (unlicensed, credited), and mvanhorn/last30days-skill (MIT), with architectural reference from Imbad0202/academic-research-skills (CC, no text merged). All API, MCP, dataset, and pricing verification is original live-checked work for this repo. Full credits: ATTRIBUTION.md in the repo.
